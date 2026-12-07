@@ -7,6 +7,7 @@ import chocomenta from "@/assets/bolo-chocomenta.png";
 import manicho from "@/assets/bolo-manicho.png";
 import cheesecake from "@/assets/bolo-cheesecake.png";
 import coco from "@/assets/bolo-coco.png";
+import maracumango from "@/assets/bolo-maracumango.png";
 
 export type Product = {
   id: string;
@@ -25,4 +26,5 @@ export const PRODUCTS: Product[] = [
   { id: "manicho", name: "Manicho", description: "Chocolate con maní crocante", image: manicho},
   { id: "cheesecake", name: "Cheesecake Maracuyá", description: "Cheesecake con maracuyá", image: cheesecake},
   { id: "coco", name: "Coco", description: "Coco rallado y dulce de leche", image: coco},
+  { id: "maracumango", name: "Maracumango", description: "Maracuyá y trocitos de mango ", image: maracumango},
 ];

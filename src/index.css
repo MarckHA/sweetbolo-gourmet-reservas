@@ -38,6 +38,12 @@
 
     --radius: 1rem;
 
+    /* Text Menu Styles */
+    --estilo-subrayado: underline;
+    --color-subrayado: currentColor; /* O un color fijo como #ff5733 */
+    --grosor-subrayado: 2px;
+    --espacio-subrayado: 4px;
+
     /* Fruit accents */
     --berry: 320 55% 38%;
     --pistachio: 95 35% 55%;
@@ -108,6 +114,13 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .subrayado-root:hover {
+    text-decoration-line: var(--estilo-subrayado);
+    text-decoration-color: var(--color-subrayado);
+    text-decoration-thickness: var(--grosor-subrayado);
+    text-underline-offset: var(--espacio-subrayado);
   }
 }
 

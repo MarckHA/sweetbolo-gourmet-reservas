@@ -95,7 +95,7 @@ const Index = () => {
         const now = new Date();
         // Configuramos aquí la fecha de cierre (Año, Mes [0-11], Día, Hora, Min, Seg)
         // Ejemplo: 16 de Mayo de 2024 a las 00:00:00
-        const offHoursDate = new Date(2026, 16, 11, 23, 59, 0); 
+        const offHoursDate = new Date(2026, 11, 7, 23, 59, 0); 
         if (now >= offHoursDate) {
           setIsReservationsOpen(false);
         }
@@ -153,8 +153,8 @@ const Index = () => {
             ¡Gracias por tu interés!
           </h1>
           <p className="text-muted-foreground text-lg">
-              Las reservas para la fecha 17/11/2026 han finalizado. 
-            Próxima apertura de reservas será el 18/11/2026. 
+              Las reservas para la fecha 08/12/2026 han finalizado. 
+            Próxima apertura de reservas será el 09/12/2026. 
             Estén atentos a nuestras redes sociales para más novedades y promociones.
           </p>
           <section 
@@ -254,9 +254,9 @@ const Index = () => {
             </span>
         </div>
         <nav className="hidden gap-6 text-sm font-medium text-muted-foreground sm:flex">
-            <button onClick={() => scrollToSection('promos')} className="transition-smooth hover:text-primary">Promos</button>
-            <button onClick={() => scrollToSection('sabores')} className="transition-smooth hover:text-primary">Sabores</button>
-            <button onClick={() => scrollToSection('contacto')} className="transition-smooth hover:text-primary">Contacto</button>
+            <button onClick={() => scrollToSection('promos')} className="transition-smooth hover:text-accent subrayado-root">Promos</button>
+            <button onClick={() => scrollToSection('sabores')} className="transition-smooth hover:text-accent subrayado-root">Sabores</button>
+            <button onClick={() => scrollToSection('contacto')} className="transition-smooth hover:text-accent subrayado-root">Contacto</button>
         </nav>
         </div>
     </header>
@@ -265,8 +265,8 @@ const Index = () => {
     <div className="bg-accent/15 border-b border-accent/20 py-2 px-4 backdrop-blur-md">
         <p className="text-center text-[10px] sm:text-xs font-medium text-primary leading-tight">
         <AlertCircle className="inline-block h-3.5 w-3.5 mr-1" />
-        <span className="font-bold text-accent">Importante:</span> Pedidos abiertos hasta las 23:59 del 16/11/26. 
-        Entregas el día 17/11/26 a partir de las 10:00   
+        <span className="font-bold text-accent">Importante:</span> Pedidos abiertos hasta las 23:59 del 07/12/26. 
+        Entregas el día 08/12/26 a partir de las 10:00   
         </p>
     </div>
     </div>
@@ -303,7 +303,7 @@ const Index = () => {
             </h1>
         
             <p className="max-w-md text-lg text-gray-100 drop-shadow-sm">
-              9 sabores únicos hechos con amor. A solo {formatMoney(0.75)} cada uno.
+              10 sabores únicos hechos con amor. A solo {formatMoney(0.75)} cada uno.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-2">
